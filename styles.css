@@ -227,3 +227,23 @@ footer{background:var(--navy);border-top:0}
 .background-grid li::marker{color:var(--sky);font-size:1.3em}
 .background-grid strong{color:var(--navy)}
 @media(max-width:760px){.background-grid{grid-template-columns:1fr;gap:14px}.background-grid>div{padding:20px}.hero-bio{font-size:.96rem}.hero-inner{padding-bottom:30px}}
+
+/* Phase 3: editorial masthead */
+.editorial-header{position:relative;background:var(--bg);border-top:1px solid rgba(69,97,115,.3);border-bottom:1px solid rgba(69,97,115,.3);backdrop-filter:none}
+.masthead{text-align:center;padding:32px 20px 25px;border-bottom:1px solid rgba(69,97,115,.3)}
+.masthead h1{font-family:Forum,Georgia,serif;font-weight:400;font-size:clamp(2.6rem,6vw,5.2rem);text-transform:uppercase;letter-spacing:.065em;line-height:1.1;margin:0 0 12px}
+.masthead-tagline{font-size:clamp(.7rem,1.3vw,.9rem);letter-spacing:.14em;font-weight:600;color:var(--muted)}
+.masthead-role{font-size:.85rem;margin-top:8px;color:var(--muted)}
+.editorial-header .nav-wrap{justify-content:center;padding:10px 12px}
+.editorial-header nav{justify-content:center;gap:4px}
+.editorial-header nav a{color:var(--navy)}
+.hero{padding-top:0}
+.cover-banner{width:100%;height:clamp(220px,24vw,280px);background-color:#071d2e;background-image:url('earth-observation.webp');background-size:cover;background-position:center right;display:flex;align-items:center;position:relative;margin:0 auto 32px;overflow:hidden}
+.cover-copy{position:relative;z-index:1;max-width:55%;padding:24px 32px;color:white}
+.cover-copy p:first-child{font-size:clamp(.9rem,1.6vw,1.3rem);font-weight:700;letter-spacing:.12em;color:white}
+.cover-copy p+p{font-size:clamp(.75rem,1.2vw,.95rem);color:#A6ED8E;margin-top:12px;line-height:1.7}
+.hero-inner{padding-bottom:36px}
+.bio-heading{font-size:1.8rem;text-align:center}
+.hero-bio{max-width:900px;text-align:justify;line-height:1.7;margin:20px auto 28px;hyphens:auto}
+@media(max-width:900px){.editorial-header .nav-wrap{justify-content:center}.editorial-header nav.open{align-items:center}.cover-copy{max-width:70%;padding:20px}.cover-banner{background-position:right center}}
+@media(max-width:540px){.masthead{padding:24px 12px 20px}.masthead-tagline{letter-spacing:.07em}.masthead-role{font-size:.76rem}.cover-copy{max-width:85%;padding:16px;background:rgba(7,29,46,.55)}.cover-banner{height:220px}.hero-bio{font-size:.95rem}}
