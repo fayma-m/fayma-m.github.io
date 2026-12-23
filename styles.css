@@ -238,7 +238,7 @@ footer{background:var(--navy);border-top:0}
 .editorial-header nav{justify-content:center;gap:4px}
 .editorial-header nav a{color:var(--navy)}
 .hero{padding-top:0}
-.cover-banner{width:100%;height:clamp(220px,24vw,280px);background-color:#071d2e;background-image:url('earth-observation.webp');background-size:cover;background-position:center right;display:flex;align-items:center;position:relative;margin:0 auto 32px;overflow:hidden}
+.cover-banner{width:100%;height:clamp(220px,24vw,280px);background-color:#071d2e;background-image:url('image_2edf6506.jpg');background-size:cover;background-position:center right;display:flex;align-items:center;position:relative;margin:0 auto 32px;overflow:hidden}
 .cover-copy{position:relative;z-index:1;max-width:55%;padding:24px 32px;color:white}
 .cover-copy p:first-child{font-size:clamp(.9rem,1.6vw,1.3rem);font-weight:700;letter-spacing:.12em;color:white}
 .cover-copy p+p{font-size:clamp(.75rem,1.2vw,.95rem);color:#A6ED8E;margin-top:12px;line-height:1.7}
