@@ -270,3 +270,21 @@ footer{background:var(--navy);border-top:0}
 .research-highlight h3{font-size:clamp(1.2rem,2vw,1.55rem);color:#1B3C59;margin-bottom:12px}
 .research-highlight h3 a{color:#1B3C59}
 .research-highlight .highlight-body{color:#456173;font-size:1rem;line-height:1.65;text-align:justify;hyphens:auto}
+
+/* Phase 4 refinement: consistent academic editorial hierarchy */
+#highlights .section-heading h2,#conferences .section-heading h2{font-family:Inter,Arial,sans-serif;font-weight:770;letter-spacing:-.035em;font-size:clamp(1.65rem,3vw,2.3rem)}
+#highlights .research-highlight,#conferences .invited-feature,#conferences .contribution,#conferences .delivered-talks{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(20px,3vw,26px)}
+#conferences .invited-feature{border-left:4px solid var(--sky)}
+#conferences .invited-feature h3,#conferences .delivered-talks>h3,#highlights .research-highlight h3{font-family:Inter,Arial,sans-serif;font-size:1.18rem;font-weight:720;letter-spacing:-.025em;line-height:1.42;color:var(--navy)}
+#conferences .invited-badge{font-size:.73rem;letter-spacing:.04em;padding:6px 10px;margin-bottom:12px}
+#conferences .invited-affiliation,#conferences .invited-feature ul,#conferences .delivered-talks ul,#highlights .highlight-body{font-family:Inter,Arial,sans-serif;font-size:.95rem;line-height:1.75;color:var(--muted)}
+#conferences .delivered-talks{margin:20px 0 28px;border-top:4px solid var(--sky)}
+#conferences .delivered-talks>h3{margin-bottom:18px}
+#conferences .delivered-talks li{margin-bottom:14px}
+#conferences .delivered-talks li li{margin-bottom:8px}
+#conferences .subheading{font-family:Inter,Arial,sans-serif;font-size:1.18rem;font-weight:720;margin:26px 0 14px}
+#conferences .contribution h3{font-size:1.05rem;line-height:1.42}
+#conferences .contribution .kicker,#highlights .highlight-category{color:var(--navy)!important;font-size:.8rem!important;font-weight:700}
+#highlights .highlight-body{text-align:justify}
+#conferences .invited-feature li::marker,#conferences .delivered-talks li::marker{color:var(--sky)}
+@media(max-width:640px){#conferences .delivered-talks{margin:16px 0 22px}#conferences .invited-feature ul,#conferences .delivered-talks ul{padding-left:19px}}
