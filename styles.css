@@ -288,3 +288,106 @@ footer{background:var(--navy);border-top:0}
 #highlights .highlight-body{text-align:justify}
 #conferences .invited-feature li::marker,#conferences .delivered-talks li::marker{color:var(--sky)}
 @media(max-width:640px){#conferences .delivered-talks{margin:16px 0 22px}#conferences .invited-feature ul,#conferences .delivered-talks ul{padding-left:19px}}
+/* Full-width mint-green section underlines */
+.section-heading h2,
+.academic-background > h2,
+.bio-heading,
+.focus-bar h2 {
+  display: block;
+  width: 100%;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.section-heading h2::after,
+.academic-background > h2::after,
+.bio-heading::after,
+.focus-bar h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: #A6ED8E;
+  border-radius: 0;
+}
+
+/* Editorial masthead and navigation */
+.editorial-header {
+  border-top: 4px double rgba(69,97,115,.4);
+  border-bottom: 1px solid rgba(69,97,115,.3);
+}
+
+.editorial-header .masthead {
+  border-bottom: 1px solid rgba(69,97,115,.3);
+  padding-top: 32px;
+  padding-bottom: 26px;
+}
+
+.editorial-header .nav-wrap {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.hero .cover-banner {
+  margin-top: 24px;
+}
+
+/* Matching COP16 and Research Highlights cards */
+#conferences .invited-feature,
+#highlights .research-highlight {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: clamp(20px,3vw,26px);
+}
+
+#conferences .invited-feature .invited-badge,
+#highlights .highlight-category {
+  display: block;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0 0 10px;
+  font-family: Inter, Arial, sans-serif;
+  font-size: .8rem !important;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: #1B3C59 !important;
+}
+
+#conferences .invited-feature h3,
+#highlights .research-highlight h3 {
+  font-family: Inter, Arial, sans-serif;
+  font-size: 1.18rem;
+  font-weight: 720;
+  line-height: 1.42;
+  color: #1B3C59;
+  margin: 0 0 12px;
+}
+
+#conferences .invited-feature .invited-affiliation,
+#conferences .invited-feature ul,
+#highlights .highlight-body {
+  font-family: Inter, Arial, sans-serif;
+  font-size: .95rem;
+  line-height: 1.75;
+  color: #456173;
+  text-align: justify;
+}
+
+#conferences .invited-feature {
+  margin-bottom: 26px;
+}
+
+@media (max-width: 640px) {
+  .editorial-header .masthead {
+    padding-top: 24px;
+    padding-bottom: 20px;
+  }
+  .hero .cover-banner {
+    margin-top: 16px;
+  }
+}
